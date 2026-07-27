@@ -1,4 +1,4 @@
-# Servus*, I'm Gabe!
+# Servus,* I'm Gabe!
 
 I like coding and learning foreign languages. I like making data understandable for myself and others. I also like to build software.
 
@@ -11,6 +11,5 @@ My main focus right now is with Python and TypeScript/JavaScript. In the past, I
 I am currently learning Docker and Flutter.
 
 I have experience working with AI tools such as Cursor and Copilot, but I try to spend most of my personal time coding without an AI agent, both to hone my skills, but also to ensure I understand the codebase I am writing or managing.
-## Note
 
 **(in German, "Servus" is a greeting that typically means "at your service!")**
