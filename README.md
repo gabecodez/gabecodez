@@ -5,18 +5,6 @@ I like coding and learning foreign languages. I like making data understandable 
 
 [Portfolio and publications](https://gabecodez.dev/)
 
-## Selected projects
-
-| Project | What you can try or contribute to |
-| --- | --- |
-| [Stillpatch](https://github.com/gabecodez/stillpatch) | A coding-agent harness that checks what a patch still contributes after the target branch moves |
-| [LingoTrail](https://github.com/gabecodez/lingotrail) | Beginner Spanish and French lessons on the web and mobile |
-| [NoteVault](https://github.com/gabecodez/notevault) | Local Markdown notes with wikilinks, backlinks, and a graph |
-| [Local Docs](https://github.com/gabecodez/local-docs) | Rich-text document editing and DOCX/PDF export |
-| [Open Nutrition](https://github.com/gabecodez/opennutrition) | A Flutter food diary with barcode scanning and photo labeling |
-| [Openlock](https://github.com/gabecodez/openlock) | An NFC-based focus app for Android |
-| [German Verb Conjugator](https://github.com/gabecodez/germanconjugator) | A browser game for practicing German verb forms |
-
 ## About me
 
 I'm a student at Kutztown University of Pennsylvania majoring in Computer Science as well as German Communication and Culture. I also have a minor in Mathematics and Spanish.
