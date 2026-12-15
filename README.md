@@ -9,6 +9,7 @@ I like coding and learning foreign languages. I like making data understandable 
 
 | Project | What you can try or contribute to |
 | --- | --- |
+| [Stillpatch](https://github.com/gabecodez/stillpatch) | A coding-agent harness that checks what a patch still contributes after the target branch moves |
 | [LingoTrail](https://github.com/gabecodez/lingotrail) | Beginner Spanish and French lessons on the web and mobile |
 | [NoteVault](https://github.com/gabecodez/notevault) | Local Markdown notes with wikilinks, backlinks, and a graph |
 | [Local Docs](https://github.com/gabecodez/local-docs) | Rich-text document editing and DOCX/PDF export |
