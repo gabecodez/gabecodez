@@ -1,20 +1,23 @@
-# Servus,* I'm Gabe!
+# Servus! I'm Gabe Sullivan
 
-I like coding and learning foreign languages. I like making data understandable for myself and others. I also like to build software.
+I build open-source desktop tools, web apps you can host yourself, and software for language learners. I study Computer Science and German Communication and Culture at Kutztown University of Pennsylvania.
 
+[Portfolio & publications](https://gabecodez.dev/) · [Language Shelf](https://gabecodez.github.io/) · [All repositories](https://github.com/gabecodez?tab=repositories)
 
-[Portfolio and publications](https://gabecodez.dev/)
+## Featured projects
 
-## About me
+| Project | What you can do | Get started |
+| --- | --- | --- |
+| [**Petal Forms**](https://github.com/gabecodez/petal-forms) | Build a conversational survey in your browser. Self-host with Node.js and SQLite to collect responses and export CSV files. | [Try the builder](https://gabecodez.github.io/petal-forms/builder/) |
+| [**Canopy Desk**](https://github.com/gabecodez/canopy-desk) | Control your desktop by voice with offline speech recognition on Windows, macOS, and Linux. | [Explore commands](https://gabecodez.github.io/canopy-desk/) |
+| [**LangCentral**](https://github.com/gabecodez/langcentral) | Explore 1,440 lessons across 48 language courses, including Classical and Ecclesiastical Latin. | [Choose a course](https://gabecodez.github.io/langcentral/) |
+| [**LingoLens**](https://github.com/gabecodez/lingolens) | Learn vocabulary from everyday photos. Tap a word or phrase to see what it means in context. | [Explore a scene](https://gabecodez.github.io/lingolens/) |
 
-I'm a student at Kutztown University of Pennsylvania majoring in Computer Science as well as German Communication and Culture. I also have a minor in Mathematics and Spanish.
+## Experiments with coding agents
 
-Earlier this year I passed 3/4 parts of the German Goethe C2 Exam (reading, listening, and speaking). Unfortunately, I failed the writing module, which I plan to retake later this year.
-## Focus
-My main focus right now is with Python and TypeScript/JavaScript. In the past, I have worked on PHP, C, C++, and Java projects.
+- [**CaseBranch**](https://github.com/gabecodez/casebranch) — Should a 25% discount on $10.01 leave $7.50 or $7.51? Compare two interpretations of a requirement and turn your choice into a runnable test.
+- [**Stillpatch**](https://github.com/gabecodez/stillpatch) — Check which parts of an agent's patch are still needed after another developer merges a change.
 
-I am currently learning Docker and Flutter.
+## Working with me
 
-I have experience working with AI tools such as Cursor and Copilot, but I try to spend most of my personal time coding without an AI agent, both to hone my skills, but also to ensure I understand the codebase I am writing or managing.
-
-**(in German, "Servus" is a greeting that typically means "at your service!")**
+I work primarily in **Python, TypeScript, and JavaScript**. If you try one of my projects, I'd love to hear what you were trying to do and where you got stuck. Open an issue in the project's repository. Language corrections are especially welcome.
